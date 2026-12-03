@@ -439,7 +439,7 @@ def render(tag, coa, coas, out_dir):
     cv = Canvas()
     draw_coat(cv, coa, (0.0, 0.0, 1.0, 1.0), (0, 0, W, H), 0, {}, coas)
     cmd = ['magick', '-size', '%dx%d' % (W, H), '-depth', '8', 'rgba:-', '-filter', 'Box', '-resize',
-           '%dx%d!' % (OUT_W, OUT_H), '+dither', '-colors', '255', '-define', 'png:compression-level=9',
+           '%dx%d!' % (OUT_W, OUT_H), '+dither', '-colors', '255', '-strip', '-define', 'png:compression-level=9',
            'PNG8:%s/%s.png' % (out_dir, tag)]
     subprocess.run(cmd, input=cv.rgba_bytes(), check=True, capture_output=True)
 

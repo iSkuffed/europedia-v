@@ -14,7 +14,7 @@
   import { SCOPE, setScope, loadScope } from './lib/scope.svelte';
   import { tick } from 'svelte';
   // bump these by hand when the data is re-extracted for a new game patch
-  const GAME_VERSION = '1.4.5', GAME_BRANCH = 'Rio Salado', DATA_UPDATED = '2026-10-30';
+  const GAME_VERSION = '1.4.9', GAME_BRANCH = 'Rio Salado', DATA_UPDATED = '2026-12-03';
   const updated = new Date(DATA_UPDATED).toLocaleDateString('en', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
   const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI'], AGES = Object.keys(DATA.ages).map(Number);
 
